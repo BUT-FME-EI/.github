@@ -28,6 +28,6 @@ Energy Institute
 Faculty of Mechanical Engineering  
 Brno University of Technology  
 
+Phone: +420 54114 2590  
+Email: oei@fme.vutbr.cz  
 Web: https://eu.fme.vutbr.cz  
-E-mail: oei@fme.vutbr.cz  
-Phone: +420 54114 2590
