@@ -14,7 +14,7 @@ please contact the repository maintainer or the Energy Institute representative.
 
 ## Private repositories
 
-- [HyFouS](https://github.com/BUT-FME-EI/HyFouS) – Analytical tool for simulating pipe fouling in nuclear power plants. This tool was developed as part of the project *Emission-free Technologies for Local Energy Sources Replacement* (TN02000012).
+- [HyFouS](https://github.com/BUT-FME-EI/HyFouS) – Analytical tool for simulating pipe fouling in nuclear power plants. This tool was developed as part of the project *NCK CANUT II: Emission-free Technologies for Local Energy Sources Replacement* (TN02000012).
 
 ## Departments
 
