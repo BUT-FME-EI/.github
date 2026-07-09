@@ -12,6 +12,10 @@ Some project repositories are private due to licensing, contractual, or
 research-related restrictions. If you need access to a private repository,
 please contact the repository maintainer or the Energy Institute representative.
 
+## Private repositories
+
+- [HyFouS](https://github.com/BUT-FME-EI/HyFouS) – Analytical tool for simulating pipe fouling in nuclear power plants. This tool was developed as part of the project *Emission-free Technologies for Local Energy Sources Replacement* (TN02000012).
+
 ## Departments
 
 - OEI – Department of Power Engineering
@@ -23,4 +27,7 @@ please contact the repository maintainer or the Energy Institute representative.
 Energy Institute  
 Faculty of Mechanical Engineering  
 Brno University of Technology  
-https://eu.fme.vutbr.cz
+
+Web: https://eu.fme.vutbr.cz  
+E-mail: oei@fme.vutbr.cz  
+Phone: +420 54114 2590
