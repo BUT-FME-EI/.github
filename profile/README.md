@@ -2,6 +2,8 @@
 
 Project repositories of the Energy Institute, Faculty of Mechanical Engineering, Brno University of Technology.
 
+<img src="assets/energy.jpg" alt="Energy Institute FME BUT" width="100%">
+
 ## About
 
 This GitHub organization hosts software, scripts, datasets, examples, and research-related project repositories developed at the Energy Institute, FME BUT.
@@ -24,6 +26,8 @@ please contact the repository maintainer or the Energy Institute representative.
 - [hydrogen](https://github.com/BUT-FME-EI/hydrogen) – Software for predicting the amount of hydrogen leakage over time. This tool was developed as part of the project *Supporting SW to Accelerate the Deployment of Hydrogen Mobility* (TN02000007). DP006: PROVOS (PROvozní aspekty VOdíkových plnicích Stanic)
 
 ## Contact
+
+<img src="assets/EI-FME-BUT.png" align="right" alt="Energy Institute FME BUT" width="290">
 
 Energy Institute  
 Faculty of Mechanical Engineering  
